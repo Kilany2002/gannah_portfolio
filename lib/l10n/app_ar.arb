@@ -1,0 +1,147 @@
+{
+  "@@locale": "ar",
+  "appTitle": "جنة العقارات",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "home": "الرئيسية",
+  "@home": {
+    "description": "Home navigation label"
+  },
+  "projects": "المشاريع",
+  "@projects": {
+    "description": "Projects navigation label"
+  },
+  "about": "من نحن",
+  "@about": {
+    "description": "About navigation label"
+  },
+  "contact": "اتصل بنا",
+  "@contact": {
+    "description": "Contact navigation label"
+  },
+  "language": "English",
+  "@language": {
+    "description": "Language switch button text - shows English when current language is Arabic"
+  },
+  "heroTitle": "عقارك المثالي في انتظارك",
+  "@heroTitle": {
+    "description": "Main hero section title"
+  },
+  "heroSubtitle": "اكتشف التطويرات العقارية المتميزة مع جنة - شريكك الموثوق في العثور على العقار المثالي.",
+  "@heroSubtitle": {
+    "description": "Hero section subtitle"
+  },
+  "exploreProjects": "استكشف مشاريعنا",
+  "@exploreProjects": {
+    "description": "Button text to explore projects"
+  },
+  "finishedProjects": "المشاريع المكتملة",
+  "@finishedProjects": {
+    "description": "Tab for completed projects"
+  },
+  "ongoingProjects": "المشاريع الجارية",
+  "@ongoingProjects": {
+    "description": "Tab for projects under construction"
+  },
+  "apartments": "الشقق",
+  "@apartments": {
+    "description": "Apartments category"
+  },
+  "shops": "المحلات التجارية",
+  "@shops": {
+    "description": "Commercial shops category"
+  },
+  "buildings": "المباني",
+  "@buildings": {
+    "description": "Buildings category"
+  },
+  "malls": "المولات",
+  "@malls": {
+    "description": "Shopping malls category"
+  },
+  "allCategories": "جميع الفئات",
+  "@allCategories": {
+    "description": "Show all project categories"
+  },
+  "location": "الموقع",
+  "@location": {
+    "description": "Location label"
+  },
+  "status": "الحالة",
+  "@status": {
+    "description": "Project status label"
+  },
+  "viewGallery": "عرض المعرض",
+  "@viewGallery": {
+    "description": "Button to view project gallery"
+  },
+  "ourMission": "رسالتنا",
+  "@ourMission": {
+    "description": "Mission section title"
+  },
+  "missionText": "تقديم حلول عقارية استثنائية تفوق توقعات عملائنا، وتسليم تطويرات عالية الجودة تعزز المجتمعات وتخلق قيمة دائمة.",
+  "@missionText": {
+    "description": "Company mission statement"
+  },
+  "ourVision": "رؤيتنا",
+  "@ourVision": {
+    "description": "Vision section title"
+  },
+  "visionText": "أن نكون الشركة العقارية الرائدة في مصر، المعروفة بالتصاميم المبتكرة والبناء المستدام ورضا العملاء.",
+  "@visionText": {
+    "description": "Company vision statement"
+  },
+  "ourHistory": "تاريخنا",
+  "@ourHistory": {
+    "description": "History section title"
+  },
+  "historyText": "تأسست جنة العقارات بشغف للتميز، وقد عملت على تحويل المشهد العقاري المصري بتطويرات متميزة تجمع بين التصميم الحديث والقيم التقليدية.",
+  "@historyText": {
+    "description": "Company history text"
+  },
+  "contactUs": "اتصل بنا",
+  "@contactUs": {
+    "description": "Contact section title"
+  },
+  "getInTouch": "تواصل معنا",
+  "@getInTouch": {
+    "description": "Contact form subtitle"
+  },
+  "name": "الاسم الكامل",
+  "@name": {
+    "description": "Name field label"
+  },
+  "email": "البريد الإلكتروني",
+  "@email": {
+    "description": "Email field label"
+  },
+  "message": "الرسالة",
+  "@message": {
+    "description": "Message field label"
+  },
+  "sendMessage": "إرسال الرسالة",
+  "@sendMessage": {
+    "description": "Submit button text"
+  },
+  "phone": "الهاتف",
+  "@phone": {
+    "description": "Phone contact label"
+  },
+  "address": "العنوان",
+  "@address": {
+    "description": "Address label"
+  },
+  "companyAddress": "سوهاج الجديدة , بجوار كومبوند ريتاج 1",
+  "@companyAddress": {
+    "description": "Company address"
+  },
+  "companyPhone": "01006858743",
+  "@companyPhone": {
+    "description": "Company phone number"
+  },
+  "companyEmail": "info@jannat-realestate.com",
+  "@companyEmail": {
+    "description": "Company email address"
+  }
+}

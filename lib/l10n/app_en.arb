@@ -1,0 +1,147 @@
+{
+  "@@locale": "en",
+  "appTitle": "Jannat Real Estate",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "home": "Home",
+  "@home": {
+    "description": "Home navigation label"
+  },
+  "projects": "Projects",
+  "@projects": {
+    "description": "Projects navigation label"
+  },
+  "about": "About Us",
+  "@about": {
+    "description": "About navigation label"
+  },
+  "contact": "Contact",
+  "@contact": {
+    "description": "Contact navigation label"
+  },
+  "language": "العربية",
+  "@language": {
+    "description": "Language switch button text - shows Arabic when current language is English"
+  },
+  "heroTitle": "Your Dream Property Awaits",
+  "@heroTitle": {
+    "description": "Main hero section title"
+  },
+  "heroSubtitle": "Discover premium real estate developments with Jannat - Your trusted partner in finding the perfect property.",
+  "@heroSubtitle": {
+    "description": "Hero section subtitle"
+  },
+  "exploreProjects": "Explore Our Projects",
+  "@exploreProjects": {
+    "description": "Button text to explore projects"
+  },
+  "finishedProjects": "Finished Projects",
+  "@finishedProjects": {
+    "description": "Tab for completed projects"
+  },
+  "ongoingProjects": "Ongoing Projects",
+  "@ongoingProjects": {
+    "description": "Tab for projects under construction"
+  },
+  "apartments": "Apartments",
+  "@apartments": {
+    "description": "Apartments category"
+  },
+  "shops": "Shops",
+  "@shops": {
+    "description": "Commercial shops category"
+  },
+  "buildings": "Buildings",
+  "@buildings": {
+    "description": "Buildings category"
+  },
+  "malls": "Malls",
+  "@malls": {
+    "description": "Shopping malls category"
+  },
+  "allCategories": "All Categories",
+  "@allCategories": {
+    "description": "Show all project categories"
+  },
+  "location": "Location",
+  "@location": {
+    "description": "Location label"
+  },
+  "status": "Status",
+  "@status": {
+    "description": "Project status label"
+  },
+  "viewGallery": "View Gallery",
+  "@viewGallery": {
+    "description": "Button to view project gallery"
+  },
+  "ourMission": "Our Mission",
+  "@ourMission": {
+    "description": "Mission section title"
+  },
+  "missionText": "To provide exceptional real estate solutions that exceed our clients' expectations, delivering quality developments that enhance communities and create lasting value.",
+  "@missionText": {
+    "description": "Company mission statement"
+  },
+  "ourVision": "Our Vision",
+  "@ourVision": {
+    "description": "Vision section title"
+  },
+  "visionText": "To be the leading real estate developer in Egypt, known for innovative designs, sustainable construction, and customer satisfaction.",
+  "@visionText": {
+    "description": "Company vision statement"
+  },
+  "ourHistory": "Our History",
+  "@ourHistory": {
+    "description": "History section title"
+  },
+  "historyText": "Founded with a passion for excellence, Jannat Real Estate has been transforming the Egyptian property landscape with premium developments that combine modern design with traditional values.",
+  "@historyText": {
+    "description": "Company history text"
+  },
+  "contactUs": "Contact Us",
+  "@contactUs": {
+    "description": "Contact section title"
+  },
+  "getInTouch": "Get in Touch",
+  "@getInTouch": {
+    "description": "Contact form subtitle"
+  },
+  "name": "Full Name",
+  "@name": {
+    "description": "Name field label"
+  },
+  "email": "Email Address",
+  "@email": {
+    "description": "Email field label"
+  },
+  "message": "Message",
+  "@message": {
+    "description": "Message field label"
+  },
+  "sendMessage": "Send Message",
+  "@sendMessage": {
+    "description": "Submit button text"
+  },
+  "phone": "Phone",
+  "@phone": {
+    "description": "Phone contact label"
+  },
+  "address": "Address",
+  "@address": {
+    "description": "Address label"
+  },
+  "companyAddress": "New Sohag, next to Retaj 1 Compound",
+  "@companyAddress": {
+    "description": "Company address"
+  },
+  "companyPhone": "01006858743",
+  "@companyPhone": {
+    "description": "Company phone number"
+  },
+  "companyEmail": "info@jannat-realestate.com",
+  "@companyEmail": {
+    "description": "Company email address"
+  }
+}
